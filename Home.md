@@ -1,0 +1,13 @@
+# Prácticas de Terraform del Master de MMC CICE
+
+
+* [Práctica No. 1](https://github.com/alvarolinarescabre/cice-terraform/wiki/Pr%C3%A1ctica-No.-1)
+* [Práctica No. 2](https://github.com/alvarolinarescabre/cice-terraform/wiki/Pr%C3%A1ctica-No.-2)
+* [Práctica No. 3](https://github.com/alvarolinarescabre/cice-terraform/wiki/Pr%C3%A1ctica-No.-3)
+* [Práctica No. 4](https://github.com/alvarolinarescabre/cice-terraform/wiki/Pr%C3%A1ctica-No.-4)
+* [Práctica No. 5](https://github.com/alvarolinarescabre/cice-terraform/wiki/Pr%C3%A1ctica-No.-5)
+* [Práctica No. 6](https://github.com/alvarolinarescabre/cice-terraform/wiki/Pr%C3%A1ctica-No.-6)
+* [Práctica No. 7](https://github.com/alvarolinarescabre/cice-terraform/wiki/Pr%C3%A1ctica-No.-7)
+* [Práctica No. 8](https://github.com/alvarolinarescabre/cice-terraform/wiki/Pr%C3%A1ctica-No.-8)
+* [Práctica No. 9](https://github.com/alvarolinarescabre/cice-terraform/wiki/Pr%C3%A1ctica-No.-9)
+* [Práctica No. 10](https://github.com/alvarolinarescabre/cice-terraform/wiki/Pr%C3%A1ctica-No.-10)
