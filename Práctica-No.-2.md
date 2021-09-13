@@ -1,0 +1,7 @@
+# Práctica No. 2
+
+- Crear una instancia EC2 basada en Amazon Linux 2 dónde contenga lo siguiente:
+
+1. Nombre: CICE-Instance
+2. Instalar a través del **user-data** httpd
+3. Crear un Security Group que permita el acceso del Puerto 80 (HHTP) a todo el mundo (0.0.0.0/0)
