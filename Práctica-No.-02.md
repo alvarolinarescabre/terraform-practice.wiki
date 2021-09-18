@@ -4,4 +4,4 @@
 
 1. Nombre: CICE-Instance
 2. Instalar a través del **user-data** httpd
-3. Crear un Security Group que permita el acceso del Puerto 80 (HHTP) a todo el mundo (0.0.0.0/0)
+3. Crear un Security Group que permita el acceso del Puerto 80 (HTTP) a todo el mundo (0.0.0.0/0)
