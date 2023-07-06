@@ -1,6 +1,6 @@
 # Práctica No. 2
 
-- Crear una instancia EC2 basada en Amazon Linux 2 dónde contenga lo siguiente:
+- Crear una instancia EC2 basada en Amazon Linux 2023 dónde contenga lo siguiente:
 
 1. Nombre: Web-Instance
 2. Instalar a través del **user-data** httpd
